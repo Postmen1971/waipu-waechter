@@ -1,0 +1,3 @@
+<resources>
+    <string name="beschreibung">Startet sich die waipu-App von selbst (z. B. beim Einschalten), schickt der Wächter sofort zum Startbildschirm (z. B. Projectivy). Liest keine Inhalte.</string>
+</resources>
